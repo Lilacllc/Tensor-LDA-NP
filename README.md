@@ -1,7 +1,7 @@
 # tensor-lda-np
 
-**Tensor Linear Discriminant Analysis (T-LDA)** — a Fisher-style linear
-discriminant for tensor-valued inputs — with an optional Neyman-Pearson
+**Tensor Linear Discriminant Analysis (T-LDA)** — a linear
+discriminant classifier for tensor-valued inputs — with an optional Neyman-Pearson
 threshold helper (**T-LDA-NP**) for bounding one class's error rate.
 
 This is the companion software package for a statistics methodology manuscript
